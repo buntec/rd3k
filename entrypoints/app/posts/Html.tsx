@@ -42,6 +42,7 @@ export const Html = memo(function Html({ html, media }: { html: string; media?: 
       ADD_ATTR: ['target'],
       RETURN_DOM_FRAGMENT: true,
     });
+    if (!fragment) return '';
     if (media) showImages(fragment, media);
     const container = document.createElement('div');
     container.append(fragment);

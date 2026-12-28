@@ -24,20 +24,25 @@
     "@wxt-dev/module-react": "^1.2.2",
     "jsdom": "^31.0.0",
     "typescript": "^5.9.3",
-    "vite": "^8.1.5",
+    "vite": "^8.3.8",
     "vitest": "^5.0.5",
-    "web-ext": "^10.5.0",
+    "web-ext": "^10.10.0",
     "wxt": "^0.21.3"
   },
   "dependencies": {
     "@astryxdesign/core": "^0.7.4",
     "@astryxdesign/theme-neutral": "^0.7.4",
     "@stylexjs/stylex": "^0.19.1",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.2",
     "hls.js": "^1.7.4",
     "lucide-react": "^1.61.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
+  },
+  "overrides": {
+    "multimatch@8": {
+      "minimatch": "^11.0.8"
+    }
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
